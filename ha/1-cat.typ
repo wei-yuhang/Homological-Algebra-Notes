@@ -605,7 +605,11 @@ This section offers some new vocabulary to describe things we have already seen.
 ]
 
 #proposition[
-  In category $cC$, $i: A->B$ is the equaliser of $f, g: B-> C$ if and only if $i$ is the largest subobject of $B$ such that $f oo i = g oo i$. In particular, $i: A->B$ is the kernel of $f: B-> C$ if and only if $i$ is the largest subobject of $B$ such that $f oo i = 0$.
+  In category $cC$, if $i: A->B$ is the equaliser of $f, g: B-> C$, then $i$ is the largest subobject of $B$ such that $f oo i = g oo i$. In particular, if $i: A->B$ is the kernel of $f: B-> C$, then $i$ is the largest subobject of $B$ such that $f oo i = 0$.
+]
+
+#remark[
+  The converse need not hold in general: the universal property of the equaliser must hold for every morphism $h : X -> B$ with $f oo h = g oo h$, not only for those that are monomorphisms (i.e. subobjects). The converse does hold whenever the equaliser of $f$ and $g$ exists, e.g. in an abelian category.
 ]
 
 The dual concept of subobjects is *quotient objects*.
